@@ -1,38 +1,32 @@
 [
-    {
-        "color":  null,
-        "url":  "https://github.com/nogphat/nogphat",
-        "name":  "nogphat",
-        "description":  null,
-        "language":  null,
-        "fork":  false,
-        "stars":  0,
-        "topics":  [
-
-                   ]
-    },
-    {
-        "color":  null,
-        "url":  "https://github.com/nogphat/QuanLyBanhNgot",
-        "name":  "QuanLyBanhNgot",
-        "description":  null,
-        "language":  "C#",
-        "fork":  false,
-        "stars":  0,
-        "topics":  [
-
-                   ]
-    },
-    {
-        "color":  null,
-        "url":  "https://github.com/nogphat/QuanLyThuCung",
-        "name":  "QuanLyThuCung",
-        "description":  null,
-        "language":  null,
-        "fork":  false,
-        "stars":  0,
-        "topics":  [
-
-                   ]
-    }
+  {
+    "name": "nogphat",
+    "url": "https://github.com/nogphat/nogphat",
+    "description": null,
+    "language": "JavaScript",
+    "color": "#f1e05a",
+    "topics": [],
+    "fork": false,
+    "stars": 0
+  },
+  {
+    "name": "QuanLyThuCung",
+    "url": "https://github.com/nogphat/QuanLyThuCung",
+    "description": null,
+    "language": null,
+    "color": null,
+    "topics": [],
+    "fork": false,
+    "stars": 0
+  },
+  {
+    "name": "QuanLyBanhNgot",
+    "url": "https://github.com/nogphat/QuanLyBanhNgot",
+    "description": null,
+    "language": "C#",
+    "color": "#7355dd",
+    "topics": [],
+    "fork": false,
+    "stars": 0
+  }
 ]
