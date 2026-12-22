@@ -1,0 +1,16 @@
+{
+  "username": "nogphat",
+  "name": "PHAT",
+  "fullName": "Ngo Hoang Anh Phat",
+  "role": "Information Technology Student | Software Developer",
+  "location": "Ho Chi Minh City, Vietnam",
+  "about": [
+    { "message": "Building web applications and exploring AI-powered development.", "date": "Present" },
+    { "message": "Learning full-stack development, Flutter and Machine Learning.", "date": "Present" },
+    { "message": "Developing CineVerse, an online cinema ticket booking system.", "date": "Present" },
+    { "message": "Started my Information Technology journey in 2024.", "date": "2024" }
+  ],
+  "stack": ["C", "C++", "C#", "Python", "JavaScript", "TypeScript", "HTML5", "CSS3", "Node.js", ".NET", "Flutter", "Dart", "Microsoft SQL Server", "Git", "GitHub", "Visual Studio Code"],
+  "projects": { "include": [], "exclude": ["nogphat"], "max": 4, "includeForks": false },
+  "links": { "GitHub": "https://github.com/nogphat", "Instagram": "https://www.instagram.com/aphatt_79/", "LinkedIn": "", "Email": "mailto:nogphat@gmail.com" }
+}

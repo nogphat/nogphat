@@ -1,0 +1,26 @@
+{
+  "name": "nogphat-profile",
+  "version": "1.0.0",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "validate": "node profile/validate.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nogphat/nogphat.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/nogphat/nogphat/issues"
+  },
+  "homepage": "https://github.com/nogphat/nogphat#readme",
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "private": true
+}
